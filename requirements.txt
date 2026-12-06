@@ -1,0 +1,10 @@
+pandas
+numpy
+duckdb
+scikit-learn
+lightgbm
+catboost
+shap
+matplotlib
+jupyter
+streamlit
