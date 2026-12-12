@@ -8,3 +8,5 @@ shap
 matplotlib
 jupyter
 streamlit
+pyarrow
+tqdm
