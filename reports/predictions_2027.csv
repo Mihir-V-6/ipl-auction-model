@@ -1,0 +1,115 @@
+rank,role,name,country,capped,overseas,base_lakh,cricsheet_id,ipl_matches_5y,career_t20_matches,t20_1y_matches,days_since_last_ipl,prev_listed,prev_sold,p_logistic,p_lightgbm,p_sold,predicted,top_reasons
+1,Bowler,Avesh Khan,India,1,0,200,eef2536f,57,140.0,14.0,220.0,1,1,0.967,0.985,0.976,sold,career_ipl_matches +; ipl_3y_matches +; prev_listed -
+2,Bowler,Deepak Chahar,India,1,0,200,23eeb873,40,150.0,17.0,206.0,1,1,0.966,0.887,0.927,sold,career_ipl_matches +; ipl_3y_matches +; days_since_last_ipl +
+3,Batter,Nitish Rana,India,0,0,50,fb2d1dda,50,162.0,17.0,222.0,1,1,0.884,0.928,0.906,sold,career_ipl_matches +; t20_1y_bowl_econ +; t20_3y_catches_per_match +
+4,Wicketkeeper,Abishek Porel,India,0,0,40,ad3b6e95,36,46.0,11.0,206.0,0,0,0.866,0.923,0.895,sold,ipl_3y_matches +; career_ipl_matches +; days_since_last_ipl +
+5,All-rounder,Nehal Wadhera,India,0,0,30,d1a60072,45,56.0,15.0,227.0,1,1,0.773,0.979,0.876,sold,ipl_3y_matches +; career_ipl_matches +; ipl_3y_bat_runs_per_match +
+6,All-rounder,Yudhvir Singh,India,0,0,30,4885bbe6,9,23.0,4.0,575.0,0,0,0.825,0.926,0.876,sold,days_since_last_t20 +; career_t20_matches +; ipl_3y_bowl_sr +
+7,Bowler,Tushar Deshpande,India,1,0,100,46a9bea1,48,94.0,16.0,201.0,1,1,0.942,0.778,0.86,sold,career_ipl_matches +; ipl_3y_matches +; prev_listed -
+8,Batter,Shimron Hetmyer,West Indies,1,1,200,48a1d7b7,63,287.0,38.0,221.0,1,0,0.726,0.973,0.85,sold,ipl_3y_matches +; career_ipl_matches +; t20_1y_matches +
+9,Wicketkeeper,Tejasvi Dahiya,India,0,0,30,f12fe2a1,2,12.0,12.0,206.0,0,0,0.771,0.808,0.789,sold,t20_1y_bat_boundary_pct +; t20_1y_bat_sr +; days_since_last_t20 +
+10,Bowler,Ishant Sharma,India,0,0,50,5bb1a1c4,24,65.0,6.0,593.0,2,2,0.65,0.912,0.781,sold,career_ipl_matches +; ipl_3y_matches +; ipl_3y_catches_per_match +
+11,Batter,Yash Dhull,India,0,0,30,dd7e9b3b,4,24.0,10.0,1306.0,2,0,0.614,0.935,0.775,sold,t20_1y_bat_boundary_pct +; days_since_last_t20 +; t20_1y_bat_sr +
+12,Batter,Sahil Parakh,India,0,0,30,926c7443,4,11.0,11.0,206.0,0,0,0.769,0.778,0.774,sold,t20_1y_bat_sr +; t20_1y_bat_boundary_pct +; days_since_last_t20 +
+13,Bowler,Umesh Yadav,India,1,0,100,cc1e8c68,27,81.0,7.0,950.0,3,1,0.766,0.765,0.765,sold,career_ipl_matches +; days_since_last_t20 +; t20_3y_catches_per_match +
+14,All-rounder,Krish Bhagat,India,0,0,30,e48a4814,3,10.0,10.0,228.0,0,0,0.786,0.708,0.747,sold,ipl_3y_matches -; t20_3y_bowl_econ_pp +; t20_1y_bowl_econ +
+15,All-rounder,Deepak Hooda,India,1,0,75,73ad96ed,45,140.0,9.0,570.0,2,1,0.601,0.855,0.728,sold,career_ipl_matches +; ipl_3y_matches +; days_since_last_t20 +
+16,Batter,Himmat Singh,India,0,0,30,ebcfef83,9,56.0,16.0,220.0,0,0,0.729,0.694,0.711,sold,t20_1y_bat_dot_pct +; t20_1y_bat_sr +; days_since_last_t20 +
+17,Batter,Mahipal Lomror,India,0,0,40,da934ee8,29,81.0,10.0,938.0,2,1,0.63,0.793,0.711,sold,ipl_3y_bat_sr_death +; t20_1y_bat_sr +; days_since_last_t20 +
+18,Bowler,Jaydev Unadkat,India,1,0,100,1e66c162,30,117.0,11.0,249.0,3,3,0.703,0.687,0.695,sold,career_ipl_matches +; prev_listed -; career_t20_matches -
+19,Batter,Shahrukh Khan,India,0,0,30,7dcb9bc9,53,100.0,15.0,230.0,1,1,0.84,0.526,0.683,sold,ipl_3y_matches +; career_ipl_matches +; t20_1y_bat_sr_death -
+20,Wicketkeeper,Ravi Singh,India,0,0,30,548516a6,1,8.0,8.0,213.0,0,0,0.734,0.628,0.681,sold,days_since_last_t20 +; t20_1y_bat_sr +; t20_1y_bat_boundary_pct +
+21,Wicketkeeper,Kunal Singh Rathore,India,0,0,30,e3851766,1,13.0,10.0,591.0,1,0,0.574,0.722,0.648,sold,days_since_last_t20 +; t20_1y_bat_boundary_pct +; t20_1y_bat_sr +
+22,Bowler,Trent Boult,New Zealand,1,1,200,a818c1be,62,181.0,15.0,228.0,1,1,0.493,0.797,0.645,sold,career_ipl_matches +; ipl_3y_matches +; prev_listed -
+23,Wicketkeeper,Rahul Tripathi,India,1,0,75,77255a9e,38,121.0,2.0,611.0,2,2,0.48,0.803,0.642,sold,career_ipl_matches +; days_since_last_t20 +; career_t20_matches -
+24,All-rounder,Prashant Veer,India,0,0,30,e148e6bd,6,14.0,13.0,212.0,0,0,0.74,0.437,0.589,sold,days_since_last_ipl +; t20_1y_bat_sr_death -; t20_3y_catches_per_match +
+25,Batter,Anmolpreet Singh,India,0,0,30,1399b39c,8,59.0,9.0,958.0,3,0,0.434,0.678,0.556,sold,days_since_last_t20 +; t20_1y_bat_dot_pct +; t20_1y_bat_sr +
+26,All-rounder,Michael Bracewell,New Zealand,1,1,200,e38bce7a,5,75.0,16.0,1305.0,4,0,0.2,0.84,0.52,sold,t20_1y_bat_sr +; days_since_last_t20 +; t20_1y_bat_boundary_pct +
+27,Bowler,Spencer Johnson,Australia,1,1,200,83c3e8e3,12,53.0,8.0,209.0,3,2,0.313,0.724,0.519,sold,days_since_last_t20 +; intl_3y_win_pct +; days_since_last_ipl +
+28,Batter,Atharva Taide,India,0,0,30,1ac746c8,10,43.0,8.0,576.0,2,1,0.572,0.455,0.513,sold,days_since_last_t20 +; t20_1y_bat_dot_pct +; t20_1y_bat_avg +
+29,Bowler,Matheesha Pathirana,Sri Lanka,1,1,200,64839cb3,33,63.0,8.0,214.0,1,1,0.433,0.562,0.498,unsold,ipl_3y_matches +; career_ipl_matches +; days_since_last_ipl +
+30,Batter,Danish Malewar,India,0,0,30,9e6032fa,2,10.0,10.0,237.0,0,0,0.698,0.251,0.475,unsold,ipl_3y_bat_avg -; ipl_3y_matches -; days_since_last_t20 +
+31,Bowler,Lalit Yadav,India,0,0,30,ad427b5c,20,73.0,6.0,970.0,3,0,0.593,0.327,0.46,unsold,days_since_last_t20 +; career_ipl_matches +; t20_3y_catches_per_match +
+32,Bowler,Kumar Kartikeya,India,0,0,30,f6d8a7ab,16,39.0,7.0,594.0,0,0,0.626,0.281,0.454,unsold,days_since_last_t20 +; ipl_3y_bat_avg -; t20_1y_win_pct +
+33,Bowler,Allah Mohammad Ghazanfar,Afghanistan,1,1,150,9ca68676,11,17.0,15.0,206.0,1,1,0.536,0.318,0.427,unsold,days_since_last_ipl +; career_t20_matches +; prev_listed -
+34,All-rounder,Aman Khan,India,0,0,30,378daa89,12,29.0,7.0,1306.0,3,1,0.516,0.325,0.42,unsold,days_since_last_t20 +; t20_1y_bat_sr_death +; t20_3y_catches_per_match -
+35,Bowler,Blair Tickner,New Zealand,1,1,100,48ad3373,0,19.0,1.0,,0,0,0.243,0.584,0.413,unsold,t20_1y_bowl_sr +; days_since_last_t20 +; intl_3y_win_pct +
+36,Bowler,Mayank Markande,India,0,0,30,a9fd84fb,22,76.0,3.0,248.0,2,2,0.389,0.431,0.41,unsold,career_ipl_matches +; ipl_3y_bowl_dot_pct +; t20_3y_bowl_econ +
+37,All-rounder,Rachin Ravindra,New Zealand,1,1,200,ba5e1069,18,68.0,12.0,605.0,3,3,0.113,0.694,0.403,unsold,t20_1y_bowl_sr +; ipl_3y_matches +; ipl_3y_bat_runs_per_match +
+38,Batter,Karun Nair,India,1,0,75,944533a5,13,83.0,8.0,225.0,3,1,0.602,0.2,0.401,unsold,career_t20_matches -; days_since_last_t20 +; t20_1y_bat_dot_pct +
+39,Bowler,Vignesh Puthur,India,0,0,30,1e030637,5,6.0,1.0,602.0,1,1,0.629,0.158,0.393,unsold,days_since_last_t20 +; career_t20_matches +; ipl_3y_bowl_dot_pct +
+40,All-rounder,James Coles,England,1,1,75,9c643d7b,0,10.0,10.0,,0,0,0.332,0.439,0.386,unsold,days_since_last_t20 +; t20_3y_bat_sr +; t20_1y_bat_dot_pct +
+41,Bowler,Shivam Mavi,India,1,0,75,c38d3503,6,48.0,2.0,1684.0,4,3,0.339,0.421,0.38,unsold,t20_1y_bowl_sr +; career_ipl_matches +; days_since_last_t20 +
+42,Bowler,Akash Deep,India,1,0,100,0a67aec0,14,35.0,0.0,573.0,2,2,0.396,0.347,0.371,unsold,t20_3y_bowl_econ +; days_since_last_t20 -; is_mega -
+43,Bowler,Vidwath Kaverappa,India,0,0,30,d4d929b0,1,7.0,2.0,951.0,2,0,0.695,0.043,0.369,unsold,t20_1y_bowl_sr +; t20_3y_bowl_dot_pct -; days_since_last_t20 +
+44,Bowler,Adam Milne,New Zealand,1,1,200,350bb1b1,2,71.0,13.0,213.0,4,1,0.19,0.543,0.367,unsold,intl_3y_bowl_dot_pct +; days_since_last_t20 +; t20_1y_bowl_econ_death +
+45,Bowler,Umran Malik,India,1,0,75,81c08fa3,23,42.0,1.0,994.0,1,1,0.521,0.2,0.36,unsold,career_ipl_matches +; days_since_last_t20 +; ipl_3y_win_pct +
+46,Bowler,Anrich Nortje,South Africa,1,1,200,acdc62f5,25,127.0,15.0,259.0,2,2,0.205,0.502,0.353,unsold,career_ipl_matches +; days_since_last_t20 -; ipl_3y_bat_avg -
+47,Batter,Daryl Mitchell,New Zealand,1,1,200,eade4650,15,138.0,26.0,942.0,3,1,0.387,0.318,0.353,unsold,career_t20_matches -; intl_3y_bat_sr +; t20_3y_bat_sr +
+48,Batter,Abhinav Manohar,India,0,0,30,0890552f,27,38.0,3.0,570.0,2,1,0.368,0.325,0.347,unsold,t20_1y_bowl_sr +; days_since_last_t20 +; career_ipl_matches +
+49,All-rounder,Mayank Rawat,India,0,0,30,2b801189,1,5.0,3.0,244.0,0,0,0.575,0.115,0.345,unsold,days_since_last_t20 +; ipl_3y_matches -; career_ipl_matches -
+50,All-rounder,Sanvir Singh,India,0,0,30,b0f2baf4,6,28.0,5.0,939.0,2,0,0.425,0.264,0.344,unsold,days_since_last_t20 +; t20_1y_bat_dot_pct +; t20_1y_win_pct +
+51,Bowler,Chetan Sakariya,India,0,0,30,2cdce1be,6,52.0,7.0,599.0,3,1,0.41,0.271,0.341,unsold,days_since_last_t20 +; t20_3y_bowl_dot_pct +; t20_1y_win_pct +
+52,Bowler,Fazalhaq Farooqi,Afghanistan,1,1,200,e9c7f0d0,12,26.0,0.0,577.0,2,1,0.15,0.529,0.339,unsold,ipl_3y_bowl_dot_pct +; t20_3y_bowl_econ +; t20_3y_bowl_sr +
+53,Bowler,Simarjeet Singh,India,0,0,30,30df8c66,14,36.0,5.0,619.0,2,1,0.602,0.053,0.327,unsold,ipl_3y_bat_avg -; days_since_last_t20 +; days_since_last_ipl -
+54,All-rounder,Praveen Dubey,India,0,0,30,ed5a5510,2,28.0,6.0,571.0,2,2,0.362,0.249,0.306,unsold,t20_1y_bat_boundary_pct +; days_since_last_t20 +; t20_3y_bat_sr +
+55,Wicketkeeper,Robin Minz,India,0,0,30,bafd0398,4,6.0,4.0,228.0,0,0,0.522,0.059,0.291,unsold,days_since_last_t20 +; career_t20_matches +; t20_3y_bat_dot_pct -
+56,Bowler,Gerald Coetzee,South Africa,1,1,200,3204c99f,14,45.0,8.0,565.0,3,2,0.238,0.339,0.289,unsold,intl_3y_bowl_dot_pct +; days_since_last_t20 -; prev_listed -
+57,All-rounder,Shamar Springer,West Indies,1,1,75,4175d211,0,49.0,16.0,,0,0,0.164,0.379,0.272,unsold,t20_1y_bat_sr_death +; intl_3y_bat_sr +; t20_3y_bowl_econ_pp +
+58,Bowler,Kuldip Yadav,India,0,0,30,030f3089,2,10.0,7.0,1319.0,3,0,0.478,0.034,0.256,unsold,days_since_last_t20 +; career_t20_matches +; career_ipl_matches -
+59,All-rounder,Nikhil Chaudhary,Australia,1,1,100,1f84183a,0,48.0,22.0,,0,0,0.229,0.277,0.253,unsold,days_since_last_t20 +; t20_1y_bat_dot_pct +; t20_1y_bat_sr_death -
+60,Bowler,Kuldeep Sen,India,1,0,75,2e78f685,12,33.0,0.0,974.0,2,2,0.385,0.092,0.238,unsold,prev_listed -; t20_3y_bowl_econ +; ipl_3y_win_pct +
+61,All-rounder,Duan Jansen,South Africa,1,1,100,8dc152d1,1,21.0,9.0,1340.0,0,0,0.324,0.147,0.235,unsold,t20_1y_bowl_sr +; days_since_last_ipl -; days_since_last_t20 -
+62,Batter,Bevon Jacobs,New Zealand,1,1,200,972f217b,0,26.0,18.0,,1,0,0.368,0.077,0.222,unsold,days_since_last_t20 +; t20_3y_bat_avg -; t20_1y_bat_dot_pct +
+63,Batter,Jake Fraser-McGurk,Australia,1,1,200,9b6e1b3f,15,80.0,13.0,609.0,2,1,0.336,0.1,0.218,unsold,career_t20_matches -; days_since_last_t20 +; ipl_3y_matches +
+64,All-rounder,Wanindu Hasaranga,Sri Lanka,1,1,200,a97c8ec2,35,142.0,19.0,575.0,3,3,0.23,0.204,0.217,unsold,career_ipl_matches +; ipl_3y_bowl_dot_pct +; t20_1y_bowl_econ_death +
+65,Batter,Manan Vohra,India,0,0,30,c03e2850,3,43.0,7.0,1323.0,3,0,0.364,0.055,0.21,unsold,days_since_last_t20 +; days_since_last_ipl -; t20_1y_bat_dot_pct -
+66,All-rounder,Hrithik Shokeen,India,0,0,30,0c9652b0,13,15.0,0.0,1302.0,3,0,0.143,0.25,0.197,unsold,career_t20_matches +; ipl_3y_matches -; t20_3y_catches_per_match +
+67,Bowler,KM Asif,India,0,0,30,798cc28e,4,35.0,10.0,1312.0,4,1,0.379,0.009,0.194,unsold,t20_3y_bat_runs_per_match -; ipl_3y_matches -; career_t20_matches -
+68,Bowler,Sonny Baker,England,1,1,200,78c12883,0,4.0,3.0,,0,0,0.357,0.002,0.18,unsold,t20_3y_bowl_dot_pct -; t20_1y_bowl_sr +; t20_1y_bowl_econ_pp -
+69,Bowler,Shamar Joseph,West Indies,1,1,75,97290faf,1,55.0,27.0,976.0,2,1,0.11,0.249,0.179,unsold,t20_1y_bowl_wkts +; t20_1y_bowl_econ_death +; t20_3y_bat_dot_pct -
+70,All-rounder,Nathan Smith,New Zealand,1,1,100,05b1aef8,0,6.0,6.0,,2,0,0.237,0.064,0.15,unsold,career_ipl_matches -; career_t20_matches +; intl_3y_bowl_dot_pct -
+71,Bowler,Matthew Fisher,New Zealand,1,1,100,7068c81e,0,3.0,3.0,,0,0,0.277,0.006,0.142,unsold,days_since_last_t20 +; career_ipl_matches -; ipl_3y_matches -
+72,Bowler,Mahli Beardman,Australia,1,1,200,b5a12740,0,14.0,11.0,,0,0,0.259,0.022,0.141,unsold,days_since_last_t20 -; ipl_3y_matches -; t20_1y_bowl_econ_death +
+73,Bowler,Will O'Rourke,New Zealand,1,1,200,cb9b8664,3,10.0,0.0,568.0,2,0,0.253,0.029,0.141,unsold,days_since_last_t20 -; intl_3y_bowl_dot_pct +; prev_listed -
+74,All-rounder,Mohammad Nabi,Afghanistan,1,1,100,62af8546,7,106.0,7.0,960.0,3,1,0.064,0.214,0.139,unsold,t20_1y_bowl_sr +; ipl_3y_bowl_dot_pct +; career_t20_matches -
+75,Bowler,Dushmantha Chameera,Sri Lanka,1,1,100,327b58d3,21,87.0,15.0,233.0,3,1,0.162,0.106,0.134,unsold,ipl_3y_bowl_dot_pct +; t20_1y_bat_dot_pct -; career_t20_matches -
+76,Bowler,Mujeeb Ur Rahman,Afghanistan,1,1,200,7d92277a,1,128.0,14.0,627.0,4,1,0.106,0.159,0.133,unsold,days_since_last_t20 -; career_t20_matches -; t20_1y_bowl_econ_death +
+77,All-rounder,Zak Foulkes,New Zealand,1,1,100,30f92334,0,22.0,5.0,,2,1,0.061,0.197,0.129,unsold,days_since_last_t20 -; intl_3y_bowl_dot_pct +; intl_3y_bat_sr +
+78,Bowler,Reece Topley,England,1,1,75,8db7f47f,6,67.0,5.0,563.0,2,2,0.024,0.233,0.129,unsold,intl_3y_bowl_dot_pct +; days_since_last_t20 -; t20_3y_bowl_dot_pct +
+79,Bowler,Maheesh Theekshana,Sri Lanka,1,1,100,f24c6701,38,157.0,30.0,591.0,2,1,0.171,0.059,0.115,unsold,career_ipl_matches +; prev_listed -; t20_3y_bat_dot_pct -
+80,Bowler,Ottneil Baartman,South Africa,1,1,100,6b9eb501,0,55.0,14.0,,1,0,0.043,0.185,0.114,unsold,t20_1y_bowl_sr +; days_since_last_t20 -; intl_3y_bowl_dot_pct +
+81,Batter,Pathum Nissanka,Sri Lanka,1,1,75,8ee36b18,10,100.0,28.0,222.0,3,1,0.177,0.043,0.11,unsold,career_t20_matches -; days_since_last_ipl +; ipl_3y_catches_per_match +
+82,Bowler,Jayden Seales,West Indies,1,1,150,ded9ff1e,0,52.0,12.0,,0,0,0.129,0.09,0.109,unsold,intl_3y_bowl_dot_pct -; t20_1y_win_pct +; ipl_3y_matches -
+83,All-rounder,Nqobani Mokoena,South Africa,1,1,75,201facae,0,16.0,16.0,,0,0,0.202,0.015,0.109,unsold,t20_1y_bat_dot_pct -; t20_1y_bowl_econ_death +; t20_3y_bat_dot_pct -
+84,Bowler,Mohit Rathee,India,0,0,30,9a5f2863,1,1.0,0.0,1347.0,3,1,0.123,0.09,0.106,unsold,days_since_last_t20 +; days_since_last_ipl -; is_mega -
+85,Batter,Sineth Jayawardena,Sri Lanka,1,1,75,e4bf3570,0,4.0,4.0,,0,0,0.173,0.038,0.105,unsold,t20_1y_bat_dot_pct -; career_t20_matches +; ipl_3y_matches -
+86,Wicketkeeper,Connor Esterhuizen,South Africa,1,1,75,ef9acbcc,0,32.0,21.0,,0,0,0.141,0.066,0.103,unsold,days_since_last_t20 -; t20_3y_bat_avg -; intl_3y_bat_sr +
+87,Bowler,Kwena Maphaka,South Africa,1,1,75,107c26fb,4,42.0,16.0,575.0,1,1,0.106,0.099,0.102,unsold,intl_3y_bowl_dot_pct +; days_since_last_t20 -; career_ipl_matches -
+88,All-rounder,Swapnil Singh,India,0,0,30,983f2f61,9,39.0,0.0,938.0,2,2,0.13,0.066,0.098,unsold,days_since_last_ipl -; ipl_3y_win_pct +; prev_listed -
+89,All-rounder,Ben Stokes,England,1,1,200,e087956b,2,54.0,0.0,1353.0,2,1,0.098,0.098,0.098,unsold,days_since_last_ipl -; days_since_last_t20 +; career_ipl_matches +
+90,Wicketkeeper,Shai Hope,West Indies,1,1,200,1fc6ef83,9,198.0,40.0,946.0,4,1,0.12,0.07,0.095,unsold,t20_1y_matches +; career_t20_matches -; intl_3y_bat_sr +
+91,All-rounder,Eathan Bosch,South Africa,1,1,75,28d6c44d,0,47.0,10.0,,0,0,0.055,0.134,0.094,unsold,intl_3y_bowl_dot_pct +; days_since_last_t20 -; t20_3y_bowl_dot_pct +
+92,All-rounder,Matthew Forde,West Indies,1,1,125,83d17bbc,0,59.0,23.0,,2,0,0.161,0.027,0.094,unsold,t20_1y_bat_dot_pct -; intl_3y_bowl_dot_pct +; t20_3y_bowl_dot_pct +
+93,All-rounder,Dian Forrester,South Africa,1,1,75,23393635,0,21.0,21.0,,0,0,0.151,0.024,0.088,unsold,days_since_last_t20 -; t20_1y_bat_avg +; t20_3y_bat_avg -
+94,All-rounder,Dan Lawrence,England,1,1,200,4b685e2d,0,20.0,8.0,,2,0,0.156,0.006,0.081,unsold,days_since_last_t20 -; t20_1y_bat_dot_pct +; t20_3y_bat_avg -
+95,Bowler,Riley Meredith,Australia,1,1,150,64775749,13,126.0,20.0,1326.0,4,0,0.158,0.003,0.081,unsold,t20_1y_bat_dot_pct -; t20_3y_bat_dot_pct +; career_t20_matches -
+96,All-rounder,Jason Smith,South Africa,1,1,75,91cd48e0,0,23.0,19.0,,0,0,0.107,0.047,0.077,unsold,t20_1y_bat_sr_death -; intl_3y_bat_avg +; career_t20_matches +
+97,All-rounder,Tanush Kotian,India,0,0,30,5724e517,1,17.0,0.0,977.0,2,0,0.089,0.051,0.07,unsold,t20_3y_bat_avg -; ipl_3y_bat_runs_per_match +; t20_3y_bat_dot_pct -
+98,Bowler,Billy Stanlake,Australia,1,1,125,6834d1f2,0,77.0,6.0,3160.0,3,0,0.134,0.003,0.069,unsold,days_since_last_ipl -; days_since_last_t20 +; career_t20_matches -
+99,All-rounder,Keemo Paul,West Indies,1,1,150,75224f22,0,135.0,16.0,2777.0,3,0,0.128,0.004,0.066,unsold,career_t20_matches -; days_since_last_ipl -; t20_1y_bowl_econ_death +
+100,Bowler,Dilshan Madushanka,Sri Lanka,1,1,75,de7d833e,1,22.0,8.0,239.0,3,1,0.089,0.039,0.064,unsold,t20_3y_bowl_econ_pp +; ipl_3y_matches -; prev_listed -
+101,All-rounder,Tom Curran,England,1,1,200,e86754b2,0,106.0,15.0,1893.0,4,1,0.104,0.01,0.057,unsold,days_since_last_t20 -; career_t20_matches -; days_since_last_ipl -
+102,All-rounder,Wiaan Mulder,South Africa,1,1,200,c96f6ac5,1,57.0,14.0,626.0,3,0,0.092,0.009,0.051,unsold,t20_1y_bat_dot_pct -; t20_3y_bowl_econ +; t20_3y_catches_per_match -
+103,All-rounder,David Wiese,South Africa,1,1,150,aa8d28ae,3,138.0,6.0,1327.0,0,0,0.055,0.041,0.048,unsold,intl_3y_bowl_dot_pct +; t20_1y_bowl_econ +; days_since_last_ipl -
+104,Wicketkeeper,Kusal Mendis,Sri Lanka,1,1,100,5d1e7582,1,124.0,28.0,565.0,4,0,0.072,0.025,0.048,unsold,career_t20_matches -; ipl_3y_bat_runs_per_match +; t20_1y_bat_dot_pct +
+105,All-rounder,Daniel Sams,Australia,1,1,150,caf69bf7,11,152.0,25.0,1670.0,4,1,0.088,0.008,0.048,unsold,days_since_last_t20 -; career_t20_matches -; days_since_last_ipl -
+106,All-rounder,Dunith Wellalage,Sri Lanka,1,1,100,736123bb,0,28.0,14.0,,3,0,0.088,0.006,0.047,unsold,t20_1y_bat_sr_death -; career_ipl_matches -; days_since_last_ipl -
+107,All-rounder,Chris Green,Australia,1,1,75,19b9f399,0,215.0,35.0,2252.0,0,0,0.066,0.023,0.045,unsold,career_t20_matches -; t20_1y_matches +; days_since_last_t20 -
+108,Bowler,Blessing Muzarabani,Zimbabwe,1,1,75,449f4e3c,2,109.0,18.0,258.0,3,0,0.079,0.003,0.041,unsold,t20_3y_bowl_dot_pct -; days_since_last_t20 -; intl_3y_bowl_dot_pct +
+109,Bowler,Arab Gul,Afghanistan,1,1,75,,0,0.0,0.0,,0,0,0.072,0.007,0.04,unsold,is_mega -; ipl_3y_matches -; days_since_last_ipl -
+110,Bowler,Richard Gleeson,England,1,1,150,402f8494,3,47.0,14.0,565.0,4,0,0.068,0.008,0.038,unsold,days_since_last_t20 -; t20_1y_bowl_econ_death +; ipl_3y_matches -
+111,Bowler,Matthew Potts,England,1,1,75,894b2d25,0,3.0,0.0,,2,0,0.06,0.005,0.032,unsold,t20_3y_bowl_econ +; days_since_last_t20 -; t20_3y_catches_per_match -
+112,Bowler,Lizaad Williams,South Africa,1,1,75,a1d95bd8,2,43.0,9.0,961.0,2,1,0.036,0.026,0.031,unsold,days_since_last_t20 -; t20_1y_bowl_econ_pp -; t20_3y_bowl_econ_pp +
+113,All-rounder,Roston Chase,West Indies,1,1,75,3feda4fa,0,149.0,32.0,,3,0,0.046,0.007,0.027,unsold,t20_1y_bowl_wkts +; t20_1y_bat_sr_death -; career_t20_matches -
+114,All-rounder,Will Sutherland,Australia,1,1,75,bc2d4f2e,0,72.0,9.0,,2,0,0.028,0.001,0.015,unsold,t20_1y_bat_sr_death -; days_since_last_t20 -; t20_3y_catches_per_match -

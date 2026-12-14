@@ -65,7 +65,9 @@ class NameMatcher:
             cs_given = t[:-1]
             # Cricsheet given part: initials like "jc" / "ra" or full words.
             raw = r.player_name.split()[:-1]
-            if all(x.isupper() and len(x) <= 4 for x in raw):        # initials
+            if not raw:                                                 # one-word Cricsheet name
+                ok = False
+            elif all(x.isupper() and len(x) <= 4 for x in raw):        # initials
                 # First initial must match the first given name; any further
                 # initials are usually middle names the auction list omits.
                 ok = "".join(raw).lower()[0] == given[0][0]

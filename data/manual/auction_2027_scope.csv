@@ -1,0 +1,115 @@
+auction_season,sr,set,name,country,role,capped,base_lakh,overseas,cricsheet_id,match_how,ipl_matches_5y,cricsheet_name
+2027,1,BA1,Bevon Jacobs,New Zealand,Batter,1,200,1,972f217b,fuzzy,0,BJ Jacobs
+2027,2,BA1,Daryl Mitchell,New Zealand,Batter,1,200,1,eade4650,fuzzy,15,DJ Mitchell
+2027,3,BA1,Jake Fraser-McGurk,Australia,Batter,1,200,1,9b6e1b3f,fuzzy,15,J Fraser-McGurk
+2027,4,BA1,Karun Nair,India,Batter,1,75,0,944533a5,fuzzy,13,KK Nair
+2027,5,BA1,Pathum Nissanka,Sri Lanka,Batter,1,75,1,8ee36b18,fuzzy,10,P Nissanka
+2027,6,BA1,Shimron Hetmyer,West Indies,Batter,1,200,1,48a1d7b7,fuzzy,63,SO Hetmyer
+2027,7,BA1,Sineth Jayawardena,Sri Lanka,Batter,1,75,1,e4bf3570,exact,0,Sineth Jayawardena
+2027,8,AL1,Ben Stokes,England,All-rounder,1,200,1,e087956b,fuzzy,2,BA Stokes
+2027,9,AL1,Deepak Hooda,India,All-rounder,1,75,0,73ad96ed,fuzzy,45,DJ Hooda
+2027,10,AL1,Dian Forrester,South Africa,All-rounder,1,75,1,23393635,fuzzy,0,D Forrester
+2027,11,AL1,Duan Jansen,South Africa,All-rounder,1,100,1,8dc152d1,override,1,D Jansen
+2027,12,AL1,Nathan Smith,New Zealand,All-rounder,1,100,1,05b1aef8,override,0,NG Smith
+2027,13,AL1,Rachin Ravindra,New Zealand,All-rounder,1,200,1,ba5e1069,fuzzy,18,R Ravindra
+2027,14,AL1,Shamar Springer,West Indies,All-rounder,1,75,1,4175d211,fuzzy,0,SK Springer
+2027,15,AL1,Wanindu Hasaranga,Sri Lanka,All-rounder,1,200,1,a97c8ec2,override,35,PWH de Silva
+2027,16,WK1,Connor Esterhuizen,South Africa,Wicketkeeper,1,75,1,ef9acbcc,fuzzy,0,C Esterhuizen
+2027,17,WK1,Kusal Mendis,Sri Lanka,Wicketkeeper,1,100,1,5d1e7582,override,1,BKG Mendis
+2027,18,WK1,Rahul Tripathi,India,Wicketkeeper,1,75,0,77255a9e,fuzzy,38,RA Tripathi
+2027,19,WK1,Shai Hope,West Indies,Wicketkeeper,1,200,1,1fc6ef83,fuzzy,9,SD Hope
+2027,20,FA1,Akash Deep,India,Bowler,1,100,0,0a67aec0,exact,14,Akash Deep
+2027,21,FA1,Anrich Nortje,South Africa,Bowler,1,200,1,acdc62f5,fuzzy,25,A Nortje
+2027,22,FA1,Avesh Khan,India,Bowler,1,200,0,eef2536f,exact,57,Avesh Khan
+2027,23,FA1,Deepak Chahar,India,Bowler,1,200,0,23eeb873,fuzzy,40,DL Chahar
+2027,24,FA1,Jaydev Unadkat,India,Bowler,1,100,0,1e66c162,fuzzy,30,JD Unadkat
+2027,25,FA1,Matheesha Pathirana,Sri Lanka,Bowler,1,200,1,64839cb3,fuzzy,33,M Pathirana
+2027,26,FA1,Trent Boult,New Zealand,Bowler,1,200,1,a818c1be,fuzzy,62,TA Boult
+2027,27,FA1,Tushar Deshpande,India,Bowler,1,100,0,46a9bea1,fuzzy,48,TU Deshpande
+2027,28,SP1,Allah Mohammad Ghazanfar,Afghanistan,Bowler,1,150,1,9ca68676,override,11,AM Ghazanfar
+2027,29,SP1,Arab Gul,Afghanistan,Bowler,1,75,1,,override_none,0,
+2027,30,SP1,Maheesh Theekshana,Sri Lanka,Bowler,1,100,1,f24c6701,fuzzy,38,M Theekshana
+2027,31,SP1,Mujeeb Ur Rahman,Afghanistan,Bowler,1,200,1,7d92277a,exact,1,Mujeeb Ur Rahman
+2027,32,UBA1,Himmat Singh,India,Batter,0,30,0,ebcfef83,exact,9,Himmat Singh
+2027,33,UBA1,Mahipal Lomror,India,Batter,0,40,0,da934ee8,fuzzy,29,MK Lomror
+2027,34,UBA1,Nitish Rana,India,Batter,0,50,0,fb2d1dda,override,50,N Rana
+2027,36,UBA1,Sahil Parakh,India,Batter,0,30,0,926c7443,fuzzy,4,SU Parakh
+2027,37,UBA1,Shahrukh Khan,India,Batter,0,30,0,7dcb9bc9,override,53,M Shahrukh Khan
+2027,39,UBA1,Yash Dhull,India,Batter,0,30,0,dd7e9b3b,fuzzy,4,YV Dhull
+2027,41,UAL1,Krish Bhagat,India,All-rounder,0,30,0,e48a4814,exact,3,Krish Bhagat
+2027,44,UAL1,Nehal Wadhera,India,All-rounder,0,30,0,d1a60072,fuzzy,45,N Wadhera
+2027,45,UAL1,Prashant Veer,India,All-rounder,0,30,0,e148e6bd,fuzzy,6,PR Veer
+2027,48,UWK1,Abishek Porel,India,Wicketkeeper,0,40,0,ad3b6e95,exact,36,Abishek Porel
+2027,51,UWK1,Ravi Singh,India,Wicketkeeper,0,30,0,548516a6,exact,1,Ravi Singh
+2027,54,UWK1,Tejasvi Dahiya,India,Wicketkeeper,0,30,0,f12fe2a1,fuzzy,2,T Dahiya
+2027,68,USP1,Kumar Kartikeya,India,Bowler,0,30,0,f6d8a7ab,fuzzy,16,K Kartikeya
+2027,69,USP1,Mayank Markande,India,Bowler,0,30,0,a9fd84fb,override,22,M Markande
+2027,72,AL2,Dan Lawrence,England,All-rounder,1,200,1,4b685e2d,fuzzy,0,DW Lawrence
+2027,73,AL2,James Coles,England,All-rounder,1,75,1,9c643d7b,fuzzy,0,JM Coles
+2027,74,AL2,Keemo Paul,West Indies,All-rounder,1,150,1,75224f22,fuzzy,0,KMA Paul
+2027,75,AL2,Michael Bracewell,New Zealand,All-rounder,1,200,1,e38bce7a,fuzzy,5,MG Bracewell
+2027,76,AL2,Nikhil Chaudhary,Australia,All-rounder,1,100,1,1f84183a,exact,0,Nikhil Chaudhary
+2027,77,AL2,Tom Curran,England,All-rounder,1,200,1,e86754b2,fuzzy,0,TK Curran
+2027,78,AL2,Wiaan Mulder,South Africa,All-rounder,1,200,1,c96f6ac5,override,1,PWA Mulder
+2027,79,AL2,Will Sutherland,Australia,All-rounder,1,75,1,bc2d4f2e,fuzzy,0,W Sutherland
+2027,80,FA2,Kuldeep Sen,India,Bowler,1,75,0,2e78f685,fuzzy,12,KR Sen
+2027,81,FA2,Mahli Beardman,Australia,Bowler,1,200,1,b5a12740,fuzzy,0,M Beardman
+2027,82,FA2,Riley Meredith,Australia,Bowler,1,150,1,64775749,fuzzy,13,RP Meredith
+2027,83,FA2,Shamar Joseph,West Indies,Bowler,1,75,1,97290faf,fuzzy,1,S Joseph
+2027,84,FA2,Shivam Mavi,India,Bowler,1,75,0,c38d3503,exact,6,Shivam Mavi
+2027,85,FA2,Sonny Baker,England,Bowler,1,200,1,78c12883,fuzzy,0,S Baker
+2027,86,FA2,Spencer Johnson,Australia,Bowler,1,200,1,83c3e8e3,fuzzy,12,SH Johnson
+2027,87,FA2,Umran Malik,India,Bowler,1,75,0,81c08fa3,exact,23,Umran Malik
+2027,89,UBA2,Abhinav Manohar,India,Batter,0,30,0,0890552f,fuzzy,27,A Manohar
+2027,91,UBA2,Atharva Taide,India,Batter,0,30,0,1ac746c8,exact,10,Atharva Taide
+2027,102,UAL2,Sanvir Singh,India,All-rounder,0,30,0,b0f2baf4,exact,6,Sanvir Singh
+2027,103,UAL2,Yudhvir Singh,India,All-rounder,0,30,0,4885bbe6,exact,9,Yudhvir Singh
+2027,109,UWK2,Kunal Singh Rathore,India,Wicketkeeper,0,30,0,e3851766,fuzzy,1,KS Rathore
+2027,110,UWK2,Robin Minz,India,Wicketkeeper,0,30,0,bafd0398,fuzzy,4,R Minz
+2027,112,UFA2,Chetan Sakariya,India,Bowler,0,30,0,2cdce1be,override,6,C Sakariya
+2027,114,UFA2,Ishant Sharma,India,Bowler,0,50,0,5bb1a1c4,fuzzy,24,I Sharma
+2027,118,UFA2,Simarjeet Singh,India,Bowler,0,30,0,30df8c66,exact,14,Simarjeet Singh
+2027,123,USP2,Mohit Rathee,India,Bowler,0,30,0,9a5f2863,exact,1,Mohit Rathee
+2027,126,USP2,Vignesh Puthur,India,Bowler,0,30,0,1e030637,fuzzy,5,V Puthur
+2027,128,AL3,Daniel Sams,Australia,All-rounder,1,150,1,caf69bf7,fuzzy,11,DR Sams
+2027,129,AL3,David Wiese,South Africa,All-rounder,1,150,1,aa8d28ae,fuzzy,3,D Wiese
+2027,130,AL3,Matthew Forde,West Indies,All-rounder,1,125,1,83d17bbc,fuzzy,0,MW Forde
+2027,131,AL3,Mohammad Nabi,Afghanistan,All-rounder,1,100,1,62af8546,exact,7,Mohammad Nabi
+2027,132,AL3,Nqobani Mokoena,South Africa,All-rounder,1,75,1,201facae,fuzzy,0,N Mokoena
+2027,133,AL3,Roston Chase,West Indies,All-rounder,1,75,1,3feda4fa,fuzzy,0,RL Chase
+2027,134,FA3,Adam Milne,New Zealand,Bowler,1,200,1,350bb1b1,fuzzy,2,AF Milne
+2027,135,FA3,Blessing Muzarabani,Zimbabwe,Bowler,1,75,1,449f4e3c,fuzzy,2,B Muzarabani
+2027,136,FA3,Dilshan Madushanka,Sri Lanka,Bowler,1,75,1,de7d833e,override,1,D Madushanka
+2027,137,FA3,Fazalhaq Farooqi,Afghanistan,Bowler,1,200,1,e9c7f0d0,exact,12,Fazalhaq Farooqi
+2027,138,FA3,Gerald Coetzee,South Africa,Bowler,1,200,1,3204c99f,fuzzy,14,G Coetzee
+2027,139,FA3,Ottneil Baartman,South Africa,Bowler,1,100,1,6b9eb501,fuzzy,0,OEG Baartman
+2027,140,FA3,Umesh Yadav,India,Bowler,1,100,0,cc1e8c68,fuzzy,27,UT Yadav
+2027,141,FA3,Will O'Rourke,New Zealand,Bowler,1,200,1,cb9b8664,fuzzy,3,W O'Rourke
+2027,145,UBA3,Anmolpreet Singh,India,Batter,0,30,0,1399b39c,exact,8,Anmolpreet Singh
+2027,147,UBA3,Manan Vohra,India,Batter,0,30,0,c03e2850,fuzzy,3,M Vohra
+2027,167,UFA3,KM Asif,India,Bowler,0,30,0,798cc28e,exact,4,KM Asif
+2027,168,UFA3,Kuldip Yadav,India,Bowler,0,30,0,030f3089,override,2,K Yadav
+2027,182,AL4,Chris Green,Australia,All-rounder,1,75,1,19b9f399,override,0,CJ Green
+2027,183,AL4,Dunith Wellalage,Sri Lanka,All-rounder,1,100,1,736123bb,override,0,DN Wellalage
+2027,184,AL4,Eathan Bosch,South Africa,All-rounder,1,75,1,28d6c44d,fuzzy,0,E Bosch
+2027,185,AL4,Jason Smith,South Africa,All-rounder,1,75,1,91cd48e0,override,0,JF Smith
+2027,186,AL4,Zak Foulkes,New Zealand,All-rounder,1,100,1,30f92334,fuzzy,0,ZGF Foulkes
+2027,187,FA4,Billy Stanlake,Australia,Bowler,1,125,1,6834d1f2,fuzzy,0,B Stanlake
+2027,188,FA4,Dushmantha Chameera,Sri Lanka,Bowler,1,100,1,327b58d3,override,21,PVD Chameera
+2027,189,FA4,Kwena Maphaka,South Africa,Bowler,1,75,1,107c26fb,fuzzy,4,KT Maphaka
+2027,190,FA4,Lizaad Williams,South Africa,Bowler,1,75,1,a1d95bd8,fuzzy,2,LB Williams
+2027,191,FA4,Matthew Fisher,New Zealand,Bowler,1,100,1,7068c81e,fuzzy,0,MJ Fisher
+2027,194,UBA4,Danish Malewar,India,Batter,0,30,0,9e6032fa,fuzzy,2,DV Malewar
+2027,214,UFA4,Vidwath Kaverappa,India,Bowler,0,30,0,d4d929b0,fuzzy,1,V Kaverappa
+2027,216,FA5,Blair Tickner,New Zealand,Bowler,1,100,1,48ad3373,fuzzy,0,BM Tickner
+2027,217,FA5,Jayden Seales,West Indies,Bowler,1,150,1,ded9ff1e,fuzzy,0,JNT Seales
+2027,218,FA5,Matthew Potts,England,Bowler,1,75,1,894b2d25,override,0,MJ Potts
+2027,219,FA5,Reece Topley,England,Bowler,1,75,1,8db7f47f,fuzzy,6,RJW Topley
+2027,220,FA5,Richard Gleeson,England,Bowler,1,150,1,402f8494,fuzzy,3,RJ Gleeson
+2027,233,UAL5,Swapnil Singh,India,All-rounder,0,30,0,983f2f61,exact,9,Swapnil Singh
+2027,237,UFA5,Lalit Yadav,India,Bowler,0,30,0,ad427b5c,exact,20,Lalit Yadav
+2027,245,UAL6,Aman Khan,India,All-rounder,0,30,0,378daa89,fuzzy,12,Aman Hakim Khan
+2027,248,UAL6,Hrithik Shokeen,India,All-rounder,0,30,0,0c9652b0,fuzzy,13,HR Shokeen
+2027,249,UAL6,Mayank Rawat,India,All-rounder,0,30,0,2b801189,exact,1,Mayank Rawat
+2027,250,UAL6,Praveen Dubey,India,All-rounder,0,30,0,ed5a5510,fuzzy,2,P Dubey
+2027,251,UAL6,Tanush Kotian,India,All-rounder,0,30,0,5724e517,exact,1,Tanush Kotian

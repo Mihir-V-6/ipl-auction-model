@@ -11,3 +11,63 @@ Shahrukh Khan,7dcb9bc9,M Shahrukh Khan
 Karn Sharma,119678fd,KV Sharma
 Shubham Dubey,6b2ff18f,SB Dubey
 Saurabh Dubey,11061889,SR Dubey (IPL debut 2026)
+Cameron Green,eaa76d3c,C Green (not CJ Green = Chris Green)
+Jamie Overton,59559bc2,J Overton
+Craig Overton,e9987a94,C Overton (SA20 2025 only)
+Matt Henry,e84ac20c,MJ Henry
+David Payne,,DA Payne in Cricsheet is a different player (BBL/2023+)
+Litton Das,0404d43c,Liton Das
+Kusal Mendis,5d1e7582,BKG Mendis
+Kamindu Mendis,08548b13,PHKD Mendis
+Kusal Perera,f21043a5,MDKJ Perera
+Dasun Shanaka,3ff033bb,MD Shanaka
+Dushmantha Chameera,327b58d3,PVD Chameera
+Amit Mishra,6b19d823,A Mishra (not Railways Amit Mishra)
+Charith Asalanka,732c038e,KIC Asalanka
+Lahiru Kumara,4751caa3,CBRLS Kumara
+Dilshan Madushanka,de7d833e,D Madushanka
+Mohit Sharma,759ac88f,MM Sharma
+Dhananjaya de Silva,7d608e12,DM de Silva
+Wanindu Hasaranga,a97c8ec2,PWH de Silva
+Dunith Wellalage,736123bb,DN Wellalage
+Dushan Hemantha,58431ca0,MADI Hemantha
+Fabian Allen,b52ffbbd,FA Allen (West Indies)
+Finn Allen,bf74b130,FH Allen (New Zealand)
+Karim Janat,62175638,Karim Janat
+Steve Smith,30a45b23,SPD Smith
+Harshal Patel,f986ca1a,HV Patel
+Shardul Thakur,1abb78f8,SN Thakur
+Sarfaraz Khan,f088b960,SN Khan
+Jhye Richardson,1ee08e9a,JA Richardson
+Wiaan Mulder,c96f6ac5,PWA Mulder
+Hanuma Vihari,94253925,GH Vihari
+Gus Atkinson,70d57519,AAP Atkinson
+Allah Ghazanfar,9ca68676,AM Ghazanfar
+Sediqullah Atal,3c28853f,Sediqullah Atal
+Bhanuka Rajapaksa,6c882e9a,PBB Rajapaksa
+Ollie Pope,,no reliable T20 match (OJ Pope BBL id unverified)
+Matthew Potts,894b2d25,MJ Potts
+Junior Dala,1cb14aa4,CJ Dala
+Nathan Smith,05b1aef8,NG Smith (New Zealand)
+Jamie Smith,c834c290,JL Smith (England)
+Josh Tongue,1f1b4c89,JC Tongue
+Binura Fernando,dabbd0ae,B Fernando (not WIA = Asitha)
+Ibrahim Zadran,,not in Cricsheet extract (Afghanistan T20Is missing?)
+Fareed Ahmad,,not in Cricsheet extract
+Nangeyalia Kharote,,not in Cricsheet extract
+Muhammad Abbas,,not in Cricsheet extract
+George Scrimshaw,,no T20 data in extract
+Ollie Robinson,,no T20 data in extract
+Nahid Rana,,N Rana fuzzy match = Nitish Rana; Nahid has no T20 before 2025 auction
+James Anderson,,J Anderson fuzzy match = Mizoram player; Anderson has no T20 in extract
+Nitish Rana,fb2d1dda,N Rana (uncapped under 5-year rule but has old T20Is)
+Mayank Markande,a9fd84fb,M Markande (has T20I so not in uncapped pool)
+Chetan Sakariya,2cdce1be,C Sakariya (has T20I so not in uncapped pool)
+Allah Mohammad Ghazanfar,9ca68676,AM Ghazanfar
+Duan Jansen,8dc152d1,D Jansen (South Africa / MI; not the Isle of Man player)
+Chris Green,19b9f399,CJ Green (not C Green = Cameron Green)
+Jason Smith,91cd48e0,JF Smith (South Africa)
+Karthik B Nair,,fuzzy matched KK Nair (Karun Nair) - different player
+Kuldip Yadav,030f3089,K Yadav (RR) - to double-check
+Kartik Yadav,,fuzzy matched K Yadav (assigned to Kuldip Yadav)
+Arab Gul,,not in Cricsheet extract

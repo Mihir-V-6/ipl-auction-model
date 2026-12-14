@@ -10,3 +10,4 @@ jupyter
 streamlit
 pyarrow
 tqdm
+tabulate
